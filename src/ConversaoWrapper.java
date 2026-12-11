@@ -13,6 +13,10 @@ public class ConversaoWrapper {
         Integer numeroWrapper = Integer.valueOf(numeroPrimitivo);
         System.out.println("Tipo wrapper (" + numeroWrapper.getClass().getSimpleName() + "): " + numeroWrapper);
 
+        // Unboxing: o objeto Integer devolve o valor primitivo que guarda.
+        int numeroDeVolta = numeroWrapper.intValue();
+        System.out.println("De volta ao primitivo (int): " + numeroDeVolta);
+
         entrada.close();
     }
 }
