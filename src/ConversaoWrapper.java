@@ -26,7 +26,7 @@ public class ConversaoWrapper {
     static int lerInteiro(Scanner entrada) {
         while (true) {
             System.out.print("Digite um número inteiro: ");
-            String texto = entrada.nextLine().replace("﻿", "").trim();
+            String texto = entrada.nextLine().replace("\uFEFF", "").trim();
 
             try {
                 return Integer.parseInt(texto);
